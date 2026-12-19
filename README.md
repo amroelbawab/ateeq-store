@@ -1,3 +1,3 @@
-# عتيق — Ateeq
+# ateeq store demo
 
-Arabic-first perfume store demo (portfolio). Static build, GitHub Pages.
+Arabic-first demo storefront built as a portfolio piece. Static site, GitHub Pages. No real orders.
